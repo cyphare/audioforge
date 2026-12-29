@@ -1,0 +1,30 @@
+# Compiled binaries & downloaded toolchains
+*.exe
+*.apk
+*.aab
+*.zip
+*.nupkg
+*.dll
+*.jks
+*.keystore
+
+# Windows build outputs & cached tools
+windows/build/
+windows/tools/
+
+# Android / Gradle
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+android/keystore.properties
+android/keystore/
+
+# IDE & OS metadata
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
